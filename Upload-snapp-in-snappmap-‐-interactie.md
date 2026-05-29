@@ -1,4 +1,4 @@
-### Gebruik
+# Gebruik
 De upload snapp in snappmap interactie is ontstaan uit de volgende user story:
 >_"Ik wil als gebruiker een foto in de snappmap zetten die mijn leraar gister heeft gemaakt."_
 
@@ -7,10 +7,10 @@ De upload snapp in snappmap interactie is ontstaan uit de volgende user story:
 * Foto opnieuw maken als die niet goed gelukt is
 * Foto uploaden
 
-# De wireflow
+### De wireflow
 <img width="866" height="471" alt="Screenshot 2026-05-29 at 17 20 53" src="https://github.com/user-attachments/assets/6179ead0-9ce4-4f7e-b2f3-e485dff9c187" />
 
-# Gebruiks vriendelijkheid
+### Gebruiks vriendelijkheid
 De interactie heeft een loading state, dit is hele fijne feedback voor de gebruiker dat de upload bezig is. Ook is er na het succesvol uploaden een succes message. Mocht het uploaden een keer niet lukken door welke reden dan ook is er een failure message die laat zien dat het mis is gegaan.
 
 https://github.com/user-attachments/assets/72730276-dcbb-4d3b-a997-d9ad718bb9c0
