@@ -55,13 +55,13 @@ https://github.com/user-attachments/assets/be6a9711-252c-47bc-bd58-ab2a681515a7
 ### Technische documentatie
 De interactie is opgebouwd volgens het principe van Progressive Enhancement.
 
-**Functional:** De basis bestaat uit HTML met server-side rendering. Als CSS en JavaScript niet beschikbaar zijn, kan de gebruiker nog steeds likes, dislikes en favorites geven.
+**Functional:** De basis bestaat uit [HTML](https://github.com/MathijsN/pleasurable-ui/blob/482b63af413f7447d65b016e089800bd33dc07ab/views/partials/snapp-actions.liquid#L3-L57) met [server-side rendering](https://github.com/MathijsN/pleasurable-ui/blob/482b63af413f7447d65b016e089800bd33dc07ab/server.js#L332-L421). Als CSS en JavaScript niet beschikbaar zijn, kan de gebruiker nog steeds likes, dislikes en favorites geven.
 
-**Reliable:** De basis is aangevuld met baseline CSS voor de huisstijl, zodat de interactie er op elk apparaat goed uitziet. Browsers die moderne CSS niet ondersteunen vallen terug op deze basisstijlen.
+**Reliable:** De basis is aangevuld met [baseline CSS](https://github.com/MathijsN/pleasurable-ui/blob/482b63af413f7447d65b016e089800bd33dc07ab/public/styles.css#L537-L637) voor de huisstijl, zodat de interactie er op elk apparaat goed uitziet. Browsers die moderne CSS niet ondersteunen vallen terug op deze basisstijlen.
 
-**Usable:** Met JavaScript is de _loading state_ toegevoegd. Tijdens het verwerken verschijnen er `...` op de plek van het getal, zodat de gebruiker ziet dat er iets gebeurt.
+**Usable:** Met [JavaScript](https://github.com/MathijsN/pleasurable-ui/blob/482b63af413f7447d65b016e089800bd33dc07ab/views/partials/snapp-actions.liquid#L86-L177) is de _loading state_ toegevoegd. Tijdens het verwerken verschijnen er `...` op de plek van het getal, zodat de gebruiker ziet dat er iets gebeurt.
 
-**Pleasurable:** Als de interactie gelukt is, krijgt de knop een kleur en speelt er een animatie af. Wisselt de gebruiker tussen een like en een dislike, dan verschijnt er een popup. 
+**Pleasurable:** Als de interactie gelukt is, krijgt de knop een kleur en speelt er een [animatie](https://github.com/MathijsN/pleasurable-ui/blob/482b63af413f7447d65b016e089800bd33dc07ab/public/styles.css#L639-L651) af. Wisselt de gebruiker tussen een like en een dislike, dan verschijnt er een [popup](https://github.com/MathijsN/pleasurable-ui/blob/482b63af413f7447d65b016e089800bd33dc07ab/views/partials/snapp-actions.liquid#L59-L80) met een [fade-animatie](https://github.com/MathijsN/pleasurable-ui/blob/482b63af413f7447d65b016e089800bd33dc07ab/public/styles.css#L653-L703). 
 
 
 
